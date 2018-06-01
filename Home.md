@@ -1,0 +1,1 @@
+Get-Mailbox * -ResultSize Unlimited | select primarysmtpaddress | export-csv c:\temp\primary.csv
